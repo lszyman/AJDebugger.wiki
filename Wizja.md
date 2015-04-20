@@ -21,4 +21,4 @@ Gdy program zatrzyma działanie na jednym z breakpointów możliwe będzie wypis
 
 W przypadku pracy z oprogramowaniem bez kodu źródłowego (zewnętrzne jary) możliwe będzie przeglądanie struktury klas obecnej w classpath, a także ich pól i metod przy użyciu refleksji.
 
-GUI będzie wyświetlało użytkownikowi zhierarchizowaną listę pakietów klas, metod, które będzie można wybrać i ustawić na nich breakpoint. Będzie też możliwe ustawienie breakpointu warunkowego, jak również zmiana stanu zmiannych.
+GUI będzie wyświetlało użytkownikowi zhierarchizowaną listę pakietów klas, metod, które będzie można wybrać i ustawić na nich breakpoint. Będzie też możliwe ustawienie breakpointu warunkowego, jak również zmiana stanu zmiennych.
