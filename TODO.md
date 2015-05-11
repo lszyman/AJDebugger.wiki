@@ -3,3 +3,4 @@
 - step out
 - przykladowa zlozona aplikacja
 - zmiana wartosci argumentow funkcji
+- wyswietlanie pliku z kodem, gdzie mamy breakpointa
