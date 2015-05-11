@@ -1,0 +1,5 @@
+- step over
+- step into
+- step out
+- przykladowa zlozona aplikacja
+- zmiana wartosci argumentow funkcji
