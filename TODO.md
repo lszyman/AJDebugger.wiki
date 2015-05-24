@@ -1,4 +1,3 @@
-- zmiana wartosci argumentow funkcji
 - ltw przy lapaniu pakietu/klasy
 - abstrakcyjny aspekt i pointcut - dziedziczenie i definiowanie przez uzytkownika.
 - przykladowa zlozona aplikacja
