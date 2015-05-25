@@ -1,4 +1,7 @@
 - ltw przy lapaniu pakietu/klasy
-- abstrakcyjny aspekt i pointcut - dziedziczenie i definiowanie przez uzytkownika.
-- przykladowa zlozona aplikacja
-- wyswietlanie pliku z kodem, gdzie mamy breakpointa
+-----------------------------------------------------  
+- adnotacja wykluczajaca klase i adnotacja debuggujaca tylko dana klase
+-----------------------------------------------------  
+- przykladowa zlozona aplikacja, dokumentacja, prezentacja
+-----------------------------------------------------  
+-- abstrakcyjny aspekt i pointcut - dziedziczenie i definiowanie przez uzytkownika.
