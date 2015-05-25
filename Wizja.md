@@ -20,3 +20,4 @@ Dynamiczne breakpointy oparte będą o wcześniej zdefiniowane punkty cięć w A
 Gdy program zatrzyma działanie na jednym z breakpointów możliwe będzie wypisanie stanu parametrów powiązanych z obecnym punktem cięcia, a także zmiana wartości parametrów o typach: String, Integer, Long, Float, Double, int, long, float, double.
 
 GUI będzie wyświetlało użytkownikowi zhierarchizowaną listę pakietów, klas i metod, które będzie można wybrać i ustawić na nich breakpoint. Będzie też możliwe ustawienie exclude breakpointu (zatrzymywanie programu przy każdym joinpoint z wyjątkiem tych uwzględnionych przez użytkownika). Biblioteka będzie umożliwiała użytkownikowi zastosowanie 2 trybów breakpointów: include i exclude. Dostępne będą następujące możliwości przejść między joinpointami: następny breakpoint (z uwzględnieniem trybu include i exclude), step into, step over, step out. 
+Dodatkowo za pomocą Load-Time-Weaving użytkownik będzie mógł definiować dodatkowe punkty cięć.
