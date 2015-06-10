@@ -1,7 +1,0 @@
-- ltw przy lapaniu pakietu/klasy
------------------------------------------------------  
-- adnotacja wykluczajaca klase i adnotacja debuggujaca tylko dana klase
------------------------------------------------------  
-- przykladowa zlozona aplikacja, dokumentacja, prezentacja
------------------------------------------------------  
--- abstrakcyjny aspekt i pointcut - dziedziczenie i definiowanie przez uzytkownika.
